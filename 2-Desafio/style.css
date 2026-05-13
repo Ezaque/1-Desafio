@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background: #f0f0f0;
+}
+
+header {
+    margin: 44px 0 144px 76px;
+    text-transform: uppercase;
+}
+
+.link-nav {
+    text-decoration: none;
+    color: #989D9C;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 23px;
+    line-height: 29px;
+    transition: color 0.3s ease;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.link-nav:hover {
+    color: #66038d;
+}
+
+.btn {
+    border: none;
+    background: #665AE1;
+    color: #ffffff;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 20.5px;
+    width: 130px;
+    height: 41px;
+    font-size: 24px;
+    line-height: 29px;
+    font-weight: 600;
+    transition: all 0.5s ease;
+}
+
+.btn:hover {
+    background: #66038d;
+    transform: scale(1.025);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-img {
+    width: 568px;
+    height: 500px; 
+    margin-left: 80px;  
+    display: inline-block; 
+}
+
+.hero-text {
+    display: inline-block;
+    
+}
+.hero-text h1 {
+   font-weight: 900;
+   color: #515151;
+   font-size: 100px;
+   line-height: 122px;
+}
+
+.hero-text h2 {
+    color: #515151;
+    font-size: 42px;
+    line-height: 71px;
+    font-weight: 500;
+}
+
+.hero-text p {
+    font-weight: 400;
+    color: #848484;
+    width: 515px;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+.btn-1 {
+    width: 238px;
+    height: 64px;
+    border-radius: 50px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    background: rgba(173, 255, 0, 1);
+    font-size: 28px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    margin-top: 40px;
+    transition: all 0.5s ease;
+}
+
+.btn-1:hover {
+    background: rgba(173, 255, 0, 0.8);
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header {
+        display: none;
+    }
+
+    .hero-img {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .hero-text h1 {
+        font-size: 60px;
+        line-height: 72px;
+    }
+
+    .hero-text h2 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    .hero-text p {
+        width: 100%;
+        font-size: 18px;
+        line-height: 24px;
+    }
+    
+}
